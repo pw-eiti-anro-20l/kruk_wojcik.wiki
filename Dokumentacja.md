@@ -1,5 +1,5 @@
 ## Wstęp
-Projekt służący do sterowania _nodem_ o nazwie _turtlenode_.
+Projekt służący do sterowania programem _turtlenode_. Zapewnie on komunikacje między nodami, oraz wykorzystuje serwer parametrów.
 
 ## Roslaunch
 Plik "start.launch" jest plikiem odpowiadającym za uruchomienie projektu. Uruchamia on jednocześnie program sterujący jak i _turtlenode_. Ustawia on też wartości serwera parametrów takie jak prędkość żółwia, oraz klawisze którymi można żółwia sterować.

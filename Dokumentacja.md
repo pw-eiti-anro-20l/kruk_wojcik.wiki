@@ -21,3 +21,6 @@ W celu uruchomienia należy
 1. Użyć polecenia "roscore".
 2. Otworzyć nowy terminal.
 3. Użyć polecenia "roslaunch anro-kruk_wojcik start.launch".
+
+## Graf komunikacji
+

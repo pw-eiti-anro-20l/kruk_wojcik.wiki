@@ -13,8 +13,7 @@ Omówione tutaj zostaną poszczególne funkcje programu.
 2. **printInfo** służy do wypisania informacji dotyczących sterowania na ekran.
 3. **main(stdscr)** - służy do odczytania wartości z serwera parametrów oraz do uruchomienia głównej pętli,
 gdzie odbywa się sterowanie żółwiem
-4. **init()** - inicjuje pracę węzła sterowania oraz uruchamia curses wrappera służącego do obsługi klawiatury w celu kontroli ruchu żółwia.
-lowania żółwia.
+4. **init()** - inicjuje pracę węzła sterowania oraz uruchamia curses wrappera służącego do obsługi klawiatury w celu kontrolowania ruchu żółwia.
 
 ## Uruchomienie projektu
 W celu uruchomienia należy

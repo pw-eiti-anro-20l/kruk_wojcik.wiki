@@ -5,9 +5,8 @@ Głównym celem realizacji laboratorium było zapoznanie się z działaniem URDF
 W celu uruchomienia projektu należy wykonać poniższe komendy:
 1. sudo -s
 2. source devel/setup.bash (będąc jednocześnie w katalogu głównym projektu)*
-3. rosrun anro2 dh_to_urdf_converter.py
-4. W celu uruchomienia modelu statycznego - roslaunch anro2 display.launch
-5. W celu uruchomienia modelu dynamicznego - roslaunch anro2 wiggly.launch
+3. W celu uruchomienia modelu statycznego - roslaunch anro2 display.launch
+4. W celu uruchomienia modelu dynamicznego - roslaunch anro2 wiggly.launch
 
 *plik "setup." zależny jest od używanej powłoki dla przykładu dla powłoki zsh należy wykonać polecenie: source/devel/setup.zsh 
 

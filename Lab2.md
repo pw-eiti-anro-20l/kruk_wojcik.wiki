@@ -35,7 +35,7 @@ Obraz przedstawiający komunikacje dla robota dynamicznego:
 2. **wiggly.urdf** - zawiera jednoznaczny opis robota dynamicznego.
 
 ## Skrytpy
-1. **dh_to_urdf_converter.py** - skrypt generujący parametry używane w plikach "urdf". Dane generowane są podstawie wartości DH. Dane generowane są do pliku o nazwie "urdf_data.yaml" znajdującego się w folderze "config".
+1. **dh_to_urdf_converter.py** - skrypt generujący parametry używane w plikach "urdf". Dane generowane są na podstawie wartości DH. Dane generowane są do pliku o nazwie "urdf_data.yaml" znajdującego się w folderze "config".
 
 ## Inne pliki konfiguracyjne
 1. **urdf.rviz** - plik zawierający parametry konfiguracyjne rviz.

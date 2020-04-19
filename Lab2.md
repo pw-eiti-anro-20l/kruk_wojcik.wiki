@@ -16,8 +16,15 @@ Zgodnie z oczekiwaniem otrzymaliśmy poniżej pokazane struktury komunikacji pod
 
 ## Robot statyczny
 Obraz przedstawiający komunikacje dla robota statycznego:
+
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/anro2/images/rosgraph1.png)
+
 ## Robot dynamiczny
 Obraz przedstawiający komunikacje dla robota dynamicznego:
+
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/anro2/images/rosgraph2.png)az przedstawiający komunikacje dla robota dynamicznego:
+
+
 
 # Pliki źródłowe
 ## Pliki "launch"

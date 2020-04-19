@@ -11,7 +11,7 @@ W celu uruchomienia projektu należy wykonać poniższe komendy:
 
 *plik "setup." zależny jest od używanej powłoki dla przykładu dla powłoki zsh należy wykonać polecenie: source/devel/setup.zsh 
 
-#Struktura projektu
+# Struktura projektu
 Zgodnie z oczekiwaniem otrzymaliśmy poniżej pokazane struktury komunikacji podczas działania projektu. Struktura została wygenerowana przy pomocy polecenia *rqt_graph*.
 
 ## Robot statyczny

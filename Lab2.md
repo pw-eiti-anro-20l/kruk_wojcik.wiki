@@ -21,7 +21,7 @@ Obraz przedstawiający komunikacje dla robota statycznego:
 ## Robot dynamiczny
 Obraz przedstawiający komunikacje dla robota dynamicznego:
 
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/anro2/images/rosgraph2.png)az przedstawiający komunikacje dla robota dynamicznego:
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/anro2/images/rosgraph2.png)
 
 
 

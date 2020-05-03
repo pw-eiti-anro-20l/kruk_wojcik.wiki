@@ -23,7 +23,9 @@ W celu uruchomienia projektu należy wykonać poniższe komendy:
 Pierwszym przeprowadzonym testem było sprawdzenie poprawności komunikacji między węzłami. Sprawdzono to posługując się komendą "rqt_graph", która wizualizuje komunikację między wezłami. Otrzymany wynik zgadza się z pokazanym w zadaniu. Wynik przedstawiony jest na rysunku poniżej. \\
 
 
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/rosgraph.png)
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/rosgraph.png) \
+Jednakże na rysunku nie widać komunikacji /nonkdl_dkin_msgs oraz /kdl_dkin_msgs z rviz, które w rzeczywistości istnieją, dlatego też załączono jeszcze jeden rysunek przedstawiający większy zakres komunikacji w projekcie. \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/rosgraph2.png) \
 
 
 Następne przeprowadzone testy polegału na testowaniu robota manualnie. Zmieniano położenia stawów i sprawdzano czy otrzymane wyniki są zgodnie z założeniami. Przykładowe położenia robota pokazane są poniżej. \

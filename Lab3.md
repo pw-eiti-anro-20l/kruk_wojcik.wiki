@@ -25,3 +25,9 @@ Pierwszym przeprowadzonym testem było sprawdzenie poprawności komunikacji mię
 
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/rosgraph.png)
 
+
+Następne przeprowadzone testy polegału na testowaniu robota manualnie. Zmieniano położenia stawów i sprawdzano czy otrzymane wyniki są zgodnie z założeniami. Przykładowe położenia robota pokazane są poniżej.
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/rviz1.png)
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/rviz1.png)
+
+

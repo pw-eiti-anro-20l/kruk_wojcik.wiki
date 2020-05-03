@@ -2,6 +2,14 @@
 Zadanie polegało na rozwinięciu projektu nr. 2. Należało dodać dwa węzły, które rozwiązuja proste zagadnienie kinematyki manipulatora. Jeden węzeł rozwiązuje zagadnienie przy użyciu KDL a drugi bez używania KDL. Należało również uwzględnić ograniczenia ruchów co do zakresu ruchu stawów.
 
 # Uruchomienie projektu
+W celu uruchomienia projektu należy wykonać poniższe komendy:
+1. sudo -s
+2. source devel/setup.bash (będąc jednocześnie w katalogu głównym projektu)*
+3. W katalogu lab3/scripts wykonać: chmod +x nonkdl_dkin.py kdl_dkin.py
+4. W katalogu głównym wykonać: roslaunch lab3 main.launch
+5. Otworzyć nowy terminal (może być nowa zakładka) wykonać ponownie polecenia 1 oraz 2 a następnie: roslaunch lab3 kinematic.launch
+6. Uruchamia się rviz w którym pojawia się robot z możliwością poruszania stawami.
+
 # Pliki źródłowe
 * config/urdf_params.yaml - plik zawierający przeliczone paramatry DH na reprezentacje przystosowaną do URDF.
 * launch/main.launch - launch, uruchamiający rviz
@@ -10,3 +18,7 @@ Zadanie polegało na rozwinięciu projektu nr. 2. Należało dodać dwa węzły,
 * urdf/robot2.xacro - opisuje strukturę oraz wygląd badanego robota w rviz.
 * scripts/kdl_dkin.py - skrypt rozwiązujący proste zagadnienie kinematyki robota przy użyciu KDL
 * scirpts/nonkdl_dkin.py - skrypt rozwiązujący proste zagadanie kinematyki robota bez użycia KDL
+
+# Testy
+Pierwszym przeprowadzonym testem było sprawdzenie poprawności komunikacji między węzłami. Sprawdzono to posługując się komendą "rqt_graph", która wizualizuje komunikację między wezłami. Otrzymany wynik zgadza się z pokazanym w zadaniu. Wynik przedstawiony jest na rysunku poniżej.
+

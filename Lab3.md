@@ -20,15 +20,17 @@ W celu uruchomienia projektu należy wykonać poniższe komendy:
 * scirpts/nonkdl_dkin.py - skrypt rozwiązujący proste zagadanie kinematyki robota bez użycia KDL
 
 # Testy
-Pierwszym przeprowadzonym testem było sprawdzenie poprawności komunikacji między węzłami. Sprawdzono to posługując się komendą "rqt_graph", która wizualizuje komunikację między wezłami. Otrzymany wynik zgadza się z pokazanym w zadaniu. Wynik przedstawiony jest na rysunku poniżej.
+Pierwszym przeprowadzonym testem było sprawdzenie poprawności komunikacji między węzłami. Sprawdzono to posługując się komendą "rqt_graph", która wizualizuje komunikację między wezłami. Otrzymany wynik zgadza się z pokazanym w zadaniu. Wynik przedstawiony jest na rysunku poniżej. \\
 
 
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/rosgraph.png)
 
 
-Następne przeprowadzone testy polegału na testowaniu robota manualnie. Zmieniano położenia stawów i sprawdzano czy otrzymane wyniki są zgodnie z założeniami. Przykładowe położenia robota pokazane są poniżej. 
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/rviz1.png)
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/rviz2.png)
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/rviz3.png)
+Następne przeprowadzone testy polegału na testowaniu robota manualnie. Zmieniano położenia stawów i sprawdzano czy otrzymane wyniki są zgodnie z założeniami. Przykładowe położenia robota pokazane są poniżej. \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/rviz1.png) \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/rviz2.png) \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/rviz3.png) \
+
+Zauważyć można że oba wyniki prostej kinematyki są identyczne dla obu węzłów (kdl i nonkdl). Jest to efekt zamierzony i oznacza poprawność wykonania zadania.
 
 

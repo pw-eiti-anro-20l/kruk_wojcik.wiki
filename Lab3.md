@@ -22,3 +22,6 @@ W celu uruchomienia projektu należy wykonać poniższe komendy:
 # Testy
 Pierwszym przeprowadzonym testem było sprawdzenie poprawności komunikacji między węzłami. Sprawdzono to posługując się komendą "rqt_graph", która wizualizuje komunikację między wezłami. Otrzymany wynik zgadza się z pokazanym w zadaniu. Wynik przedstawiony jest na rysunku poniżej.
 
+
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/rosgraph.png)
+

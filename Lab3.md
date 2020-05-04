@@ -10,6 +10,8 @@ W celu uruchomienia projektu należy wykonać poniższe komendy:
 5. Otworzyć nowy terminal (może być nowa zakładka) wykonać ponownie polecenia 1 oraz 2 a następnie: roslaunch lab3 kinematic.launch
 6. Uruchamia się rviz w którym pojawia się robot z możliwością poruszania stawami.
 
+*Komenda zależna jest od używanej powłoki np. dla zsh należy użyć source devel/setup.zsh
+
 # Pliki źródłowe
 * config/urdf_params.yaml - plik zawierający przeliczone paramatry DH na reprezentacje przystosowaną do URDF.
 * launch/main.launch - launch, uruchamiający rviz

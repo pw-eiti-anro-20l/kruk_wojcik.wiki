@@ -38,6 +38,8 @@ Następne przeprowadzone testy polegału na testowaniu robota manualnie. Zmienia
 Zauważyć można że oba wyniki prostej kinematyki są identyczne dla obu węzłów (kdl i nonkdl). Jest to efekt zamierzony i oznacza poprawność wykonania zadania.
 
 # Ograniczenia ruchu stawów
-Ograniczenia ruchu stawów zaimplementowane zostały tylko dla wersji bez użycia KDL. Używając ograniczeń takich samych jak tych zdefiniowanych w pliku urdf,
+Ograniczenia ruchu stawów zaimplementowane zostały tylko dla wersji bez użycia KDL. Używając ograniczeń takich samych jak tych zdefiniowanych w pliku urdf, nie zanotowano żadnych różnic w zachowaniu robota, jednakże po zmienieniu wartości ograniczeń na takie znajdujące się wewnątrz przedziały zdefiniowanego w plikach urdf, zauważono zmiany w zachowaniu robota podczas poruszania. W badanym przypadku zmieniono ograniczenia pierwszego stawu na zakres [-0.3 0]. Podczas żądania aby robot znalazł się w położeniu innym niż zdefiniowany otrzymujemy wynik przedstawiony na poniższych rysunkach. \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/bounds1.png) \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/bounds2.png)
 
 

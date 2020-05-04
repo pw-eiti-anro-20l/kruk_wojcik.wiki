@@ -44,7 +44,8 @@ Zauważyć można że oba wyniki prostej kinematyki są identyczne dla obu węz�
 
 Przetestowano projekt używająć też rqt_plot i sprawdzająć czy otrzymane wykresy się pokrywają, tzn. oczekiwane położenie wygenerowane przez non_kdl i przez kdl jest identyczne. Otrzymano wyniki zadowalające, ponieważ wszystkie wykresy były zgodne. Dla poszczególnych wartości położenia tj. x, y, z, wykresy przedstawione są poniżej. \
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/plot1.png) \
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/plot1.png) \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/plot2.png) \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/plot3.png) \
 
 
 

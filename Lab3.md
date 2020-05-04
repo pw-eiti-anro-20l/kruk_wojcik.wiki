@@ -21,6 +21,11 @@ W celu uruchomienia projektu należy wykonać poniższe komendy:
 * scripts/kdl_dkin.py - skrypt rozwiązujący proste zagadnienie kinematyki robota przy użyciu KDL
 * scirpts/nonkdl_dkin.py - skrypt rozwiązujący proste zagadanie kinematyki robota bez użycia KDL
 
+# Ograniczenia ruchu stawów
+Ograniczenia ruchu stawów zaimplementowane zostały tylko dla wersji bez użycia KDL. Używając ograniczeń takich samych jak tych zdefiniowanych w pliku urdf, nie zanotowano żadnych różnic w zachowaniu robota, jednakże po zmienieniu wartości ograniczeń na takie znajdujące się wewnątrz przedziały zdefiniowanego w plikach urdf, zauważono zmiany w zachowaniu robota podczas poruszania. W badanym przypadku zmieniono ograniczenia pierwszego stawu na zakres [-0.3 0]. Podczas żądania aby robot znalazł się w położeniu innym niż zdefiniowany otrzymujemy wynik przedstawiony na poniższych rysunkach. \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/bounds1.png) \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/bounds3.png) \
+
 # Testy
 Pierwszym przeprowadzonym testem było sprawdzenie poprawności komunikacji między węzłami. Sprawdzono to posługując się komendą "rqt_graph", która wizualizuje komunikację między wezłami. Otrzymany wynik zgadza się z pokazanym w zadaniu. Wynik przedstawiony jest na rysunku poniżej. \\
 
@@ -37,10 +42,9 @@ Następne przeprowadzone testy polegału na testowaniu robota manualnie. Zmienia
 
 Zauważyć można że oba wyniki prostej kinematyki są identyczne dla obu węzłów (kdl i nonkdl). Jest to efekt zamierzony i oznacza poprawność wykonania zadania.
 
-# Ograniczenia ruchu stawów
-Ograniczenia ruchu stawów zaimplementowane zostały tylko dla wersji bez użycia KDL. Używając ograniczeń takich samych jak tych zdefiniowanych w pliku urdf, nie zanotowano żadnych różnic w zachowaniu robota, jednakże po zmienieniu wartości ograniczeń na takie znajdujące się wewnątrz przedziały zdefiniowanego w plikach urdf, zauważono zmiany w zachowaniu robota podczas poruszania. W badanym przypadku zmieniono ograniczenia pierwszego stawu na zakres [-0.3 0]. Podczas żądania aby robot znalazł się w położeniu innym niż zdefiniowany otrzymujemy wynik przedstawiony na poniższych rysunkach. \
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/bounds1.png) \
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/bounds3.png)
+Przetestowano projekt używająć też rqt_plot i sprawdzająć czy otrzymane wykresy się pokrywają, tzn. oczekiwane położenie wygenerowane przez non_kdl i przez kdl jest identyczne. Otrzymano wyniki zadowalające, ponieważ wszystkie wykresy były zgodne. Dla poszczególnych wartości położenia tj. x, y, z, wykresy przedstawione są poniżej. \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/plot1.png) \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/plot1.png) \
 
 
 

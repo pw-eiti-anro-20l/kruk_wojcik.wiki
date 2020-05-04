@@ -43,3 +43,4 @@ Ograniczenia ruchu stawów zaimplementowane zostały tylko dla wersji bez użyci
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab3/images/bounds2.png)
 
 
+

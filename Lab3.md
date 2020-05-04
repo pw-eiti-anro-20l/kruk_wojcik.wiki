@@ -37,4 +37,7 @@ Następne przeprowadzone testy polegału na testowaniu robota manualnie. Zmienia
 
 Zauważyć można że oba wyniki prostej kinematyki są identyczne dla obu węzłów (kdl i nonkdl). Jest to efekt zamierzony i oznacza poprawność wykonania zadania.
 
+# Ograniczenia ruchu stawów
+Ograniczenia ruchu stawów zaimplementowane zostały tylko dla wersji bez użycia KDL. Używając ograniczeń takich samych jak tych zdefiniowanych w pliku urdf,
+
 

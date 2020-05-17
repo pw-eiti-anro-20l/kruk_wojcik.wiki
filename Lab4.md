@@ -34,12 +34,17 @@ W celu uruchomienia 2 zadania:
 * urdf/robot2.xacro - zawiera opis badanego robota w rviz
 
 # Działanie progamu
-# Zadanie 1
+## Zadanie 1
 Przykładowe działanie pokazane jest na rysunkach poniżej
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/1.png) \
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/2.png) \
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/3.png) \
 
-# Zadanie 2
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/1.png) \
+## Zadanie 2
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/a.png) \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/b.png) \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/c.png) \
+
+# Testy
+Program przetestowano 
 

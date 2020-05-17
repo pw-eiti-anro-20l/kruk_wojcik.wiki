@@ -2,20 +2,23 @@
 Laboratorium polegało na stworzeniu dwóch węzłów. Pierwszy miał za zadanię interpolowania trajektorii w przestrzeni konfiguracyjnej. Drugi natomiast generowania, poprzez interpolację, pozycje pewnego układu w przestrzeni operacyjnej (Kartezjańskiej). Należało dwa typy interpolacji. W projekcie posłużono się językiem programowania Python.
 # Uruchomienie projektu
 W celu uruchomienia projektu należy wykonać poniższe komendy:
-1. source devel/setup.bash (będąc jednocześnie w katalogu głównym projektu)*
-2. W katalogu lab4/scripts wykonać: chmod +x jint.py oint.py start_oint.py
-3. W katalogu głównym wykonać: roslaunch lab4 main.launch
-4. Otworzyć nowy terminal (może być nowa zakładka) wykonać ponownie polecenie nr 1.
-Następnie, w celu uruchomienia 1 zadania:
-5. rosrun lab4 jint.py
-6. Otworzyć nowy terminal a w nim wykonać polecenie nr. 1
-7. rosservice call /jint_control_srv <dane>
-W celu uruchomienia 2 zadania:
-5. rosrun lab4 oint.py
-6. Otworzyć nowy terminal a w nim wykonać polecenie nr. 1
-7. rosservice call /jint_control_srv <dane>
+* source devel/setup.bash (będąc jednocześnie w katalogu głównym projektu)*
+* W katalogu lab4/scripts wykonać: chmod +x jint.py oint.py start_oint.py
+* W katalogu głównym wykonać: roslaunch lab4 main.launch
+* Otworzyć nowy terminal (może być nowa zakładka) wykonać ponownie polecenie nr 1.
 
-*Komenda zależna jest od używanej powłoki np. dla zsh należy użyć source devel/setup.zsh
+Następnie, w celu uruchomienia 1 zadania:
+* rosrun lab4 jint.py
+* Otworzyć nowy terminal a w nim wykonać polecenie nr. 1
+* rosservice call /jint_control_srv "{base_link_link1: 0.0, link1_link2: 0.0, link2_link3: 0.0, time: 0.0, type: ''}" **
+
+W celu uruchomienia 2 zadania:
+* rosrun lab4 oint.py
+* Otworzyć nowy terminal a w nim wykonać polecenie nr. 1
+* rosservice call /oint_control_srv "{x: 0.0, y: 0.0, z: 0.0, qx: 0.0, qy: 0.0, qz: 0.0, qw: 0.0, time: 0.0, type: ''}" **
+
+*Komenda zależna jest od używanej powłoki np. dla zsh należy użyć source devel/setup.zsh \
+**Możliwe typy to : "linear", "spline". 
 
 # Pliki źródłowe
 * config/urdf_params.yaml - zawiera przeliczone paramatry DH na reprezentacje przystosowaną do URDF.

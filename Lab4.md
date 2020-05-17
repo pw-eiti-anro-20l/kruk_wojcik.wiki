@@ -33,6 +33,15 @@ W celu uruchomienia 2 zadania:
 * srv/oint.srv - określa request w service typu oint
 * urdf/robot2.xacro - zawiera opis badanego robota w rviz
 
+# Struktura projektu
+Strukturę projektu wygenerowano przy pomocy rqt_graph. \
+
+## Zadanie 1
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/rosgraph.png) \
+
+## Zadanie 2
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/rosgraph2.png) \
+
 # Działanie progamu
 ## Zadanie 1
 Przykładowe działanie pokazane jest na rysunkach poniżej
@@ -46,5 +55,11 @@ Przykładowe działanie pokazane jest na rysunkach poniżej
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/c.png) \
 
 # Testy
-Program przetestowano 
+Program przetestowano przy pomocy polecenia rqt_plot. Otrzymane efekty są na rys. poniżej. \
+
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/image2.png) \
+
+Otrzymane efekty zgadzają się z oczekiwanymi.
+
+
 

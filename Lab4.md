@@ -34,7 +34,7 @@ W celu uruchomienia 2 zadania:
 * urdf/robot2.xacro - zawiera opis badanego robota w rviz
 
 # Struktura projektu
-Strukturę projektu wygenerowano przy pomocy rqt_graph. \
+Strukturę projektu wygenerowano przy pomocy rqt_graph. 
 
 ## Zadanie 1
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/rosgraph.png) \

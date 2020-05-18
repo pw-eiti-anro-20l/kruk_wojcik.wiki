@@ -52,12 +52,12 @@ Przykładowe działanie pokazane jest na rysunkach poniżej
 ## Zadanie 2
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/a.png) \
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/b.png) \
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/c.png) \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/c.png) 
 
 # Testy
-Program przetestowano przy pomocy polecenia rqt_plot. Otrzymane efekty są na rys. poniżej. \
+Program przetestowano przy pomocy polecenia rqt_plot. Otrzymane efekty są na rys. poniżej.
 
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/image2.png) \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/image2.png) 
 
 Otrzymane efekty zgadzają się z oczekiwanymi.
 

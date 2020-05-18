@@ -37,17 +37,17 @@ W celu uruchomienia 2 zadania:
 Strukturę projektu wygenerowano przy pomocy rqt_graph. 
 
 ## Zadanie 1
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/rosgraph.png) \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/rosgraph.png) 
 
 ## Zadanie 2
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/rosgraph2.png) \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/rosgraph2.png) 
 
 # Działanie progamu
 ## Zadanie 1
 Przykładowe działanie pokazane jest na rysunkach poniżej
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/1.png) \
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/2.png) \
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/3.png) \
+![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/3.png) 
 
 ## Zadanie 2
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/a.png) \
@@ -74,7 +74,7 @@ Poniżej przedstawiony jest wykres dla zmian orientacji układu przy użyciu int
 
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/pp2.png)
 
-Wnioski w przypadku zmian orientacji są takie sam jak wnioski przypadku zmian położenia. \
+Wnioski w przypadku zmian orientacji są takie same jak wnioski przypadku zmian położenia. \
 W powyższych wykresach należy zwrócić uwagę, że niezależnie czy korzystamy z interpolacji liniowej czy interpolacji splajnami, efekt końcowy jest taki sam, tj. końcowe położenie/orientacja układu jest takie samo. Dowodzi to poprawności implementacji interpolacji.
 
 

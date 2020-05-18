@@ -64,7 +64,7 @@ Na poniższym wykresie pokazane są efekty interpolacji splajnami dla takiej sam
 
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/pop2.png)
 
-Jeśli porówanymy oba wykresy, można zauważyć różnice. Wynikają one z różnych rodzaji wykorzystywanych interpolacji. W pierwszym przypadku wartosć zmienia się liniowa. Natomiast w drugim przypadku zmiana jest nielinowa, wynika z cech interpolacji splajnami. Nieliniowść najbardziej widać na początku i na końcu ruchu układu gdzie można zaobserwować przyśpieszenie i hamowanie.  
+Jeśli porówanymy oba wykresy, można zauważyć różnice. Wynikają one z różnych rodzaji wykorzystywanych interpolacji. W pierwszym przypadku wartosć zmienia się liniowo. Natomiast w drugim przypadku zmiana jest nielinowa, wynika to z cech interpolacji splajnami. Nieliniowść najbardziej widać na początku i na końcu ruchu układu gdzie można zaobserwować "przyśpieszenie" i "hamowanie" układu.  
 
 Poniżej przedstawiony jest wykres dla zmian orientacji układu przy użyciu interpolacji liniowej.
 
@@ -75,7 +75,7 @@ Poniżej przedstawiony jest wykres dla zmian orientacji układu przy użyciu int
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/pp2.png)
 
 Wnioski w przypadku zmian orientacji są takie same jak wnioski przypadku zmian położenia. \
-W powyższych wykresach należy zwrócić uwagę, że niezależnie czy korzystamy z interpolacji liniowej czy interpolacji splajnami, efekt końcowy jest taki sam, tj. końcowe położenie/orientacja układu jest takie samo. Dowodzi to poprawności implementacji interpolacji.
+W powyższych wykresach należy zwrócić uwagę, że niezależnie czy korzystamy z interpolacji liniowej czy interpolacji splajnami, efekt końcowy jest taki sam, tj. końcowe położenie/orientacja układu jest takie samo. Dowodzi to poprawności implementacji obu metod interpolacji.
 
 
 
